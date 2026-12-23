@@ -1,0 +1,14 @@
+{
+    "historicBars": 60,
+
+    "symbols": {
+        "AAPL": { "class": "stock", "identifier": "AAPL" }
+    },
+
+    "params": {
+        "days": 7,
+        "lagDays": 2,
+        "minRatio": 1.2,
+        "minDays": 3
+    }
+}
